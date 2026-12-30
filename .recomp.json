@@ -1,0 +1,52 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Banjo-Kazooie",
+  "wikidata": "Q129000",
+  "system": "N64",
+  "type": "port",
+  "original": {
+    "region": "USA",
+    "revision": "1.0",
+    "serial": "NUS-NBKE-USA",
+    "sha1": "1fe1632098865f639e22c11b9a81ee8f29c75d7a",
+    "crc32": "ad429961",
+    "size": 16777216
+  },
+  "project": "Lighthouse for Xbox (UWP port)",
+  "status": "playable",
+  "targets": [
+    "Xbox Series"
+  ],
+  "toolchain": "Libultraship",
+  "approach": "UWP port of Lighthouse, with the architecture of the Starship port: the game as a library inside an Xbox app.",
+  "started": "2026-09-16",
+  "maintainers": [
+    {
+      "name": "jajdp",
+      "link": "https://github.com/jajdp"
+    }
+  ],
+  "links": [
+    {
+      "label": "Original project",
+      "url": "https://github.com/HarbourMasters/Lighthouse"
+    },
+    {
+      "label": "Port architecture",
+      "url": "https://github.com/JRickey/Starship"
+    }
+  ],
+  "help": [
+    "Play it to the end and report how it went",
+    "Measure its frame rate on the console",
+    "Get rid of the notice that has to be closed on every start",
+    "Test it on an Xbox Series S"
+  ],
+  "tags": [
+    "xbox",
+    "uwp",
+    "dev-mode",
+    "platformer"
+  ],
+  "notes": "This is a port: the PC game is Lighthouse, by Harbour Masters. This repository has what the Xbox needs, as a recipe to build it, with no executables. It is played with a controller on two Series X consoles. Still to do: play it to the end, measure its frame rate and test it on a Series S. A notice has to be closed every time it starts."
+}
